@@ -37,10 +37,23 @@ This is an **ongoing journey**, with new problems added as I keep grinding! 💻
 ## Array
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Database
 |  |
 | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/1757-recyclable-and-low-fat-products) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
