@@ -71,4 +71,12 @@ This is an **ongoing journey**, with new problems added as I keep grinding! 💻
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
