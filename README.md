@@ -37,6 +37,7 @@ This is an **ongoing journey**, with new problems added as I keep grinding! 💻
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -47,6 +48,7 @@ This is an **ongoing journey**, with new problems added as I keep grinding! 💻
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
@@ -55,5 +57,18 @@ This is an **ongoing journey**, with new problems added as I keep grinding! 💻
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Praveendwivediii/Leetcode-Problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
